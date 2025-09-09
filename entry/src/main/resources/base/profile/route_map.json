@@ -1,0 +1,12 @@
+{
+  "routerMap": [
+    {
+      "name": "Webview",
+      "pageSourceFile": "src/main/ets/pages/Webview.ets",
+      "buildFunction": "WebviewBuilder",
+      "data": {
+        "description": "this is webview"
+      }
+    }
+  ]
+}
