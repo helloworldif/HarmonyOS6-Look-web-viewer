@@ -10,7 +10,6 @@ export function WebviewBuilder(name:string,parm:string){
 
 struct Webview{
   uiContsxt:UIContext=this.getUIContext();
-
   public  webString:string=""
   private webviewController:WebviewController=new webview.WebviewController();
   pathStack:NavPathStack|undefined=undefined;
@@ -42,17 +41,19 @@ struct Webview{
   build(){
     NavDestination(){
       Web({
-        src:"www.baidu.com",
+        src:"https://cn.bing.com/search?q="+this.webString+"&qs=HS&sk=HS1&sc=20-0&cvid=47153628BBDF43819C932916E7554F61&FORM=QBLH&sp=2&lq=0",
         controller:this.webviewController,
         renderMode:RenderMode.ASYNC_RENDER
       })
+        .onPageBegin(()=>{
+
+        })
         .onControllerAttached(()=>{
           if (!(this.webString='')) {
             this.webviewController.loadUrl("https://cn.bing.com/search?q="+this.webString+"&qs=HS&sk=HS1&sc=20-0&cvid=47153628BBDF43819C932916E7554F61&FORM=QBLH&sp=2&lq=0")
-            this.uiContsxt.showAlertDialog({
-              message:"内容是"+this.webString
-            })
+
           }
+          //配置UA参数
         })
         .overScrollMode(OverScrollMode.ALWAYS)
         .layoutMode(WebLayoutMode.NONE)
@@ -65,7 +66,6 @@ struct Webview{
     .onReady((context:NavDestinationContext)=>{
       this.webString=context.pathInfo.param as string;
       this.pathStack=context.pathStack;
-
     })
   }
 
