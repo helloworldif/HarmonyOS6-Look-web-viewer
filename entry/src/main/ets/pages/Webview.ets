@@ -11,9 +11,15 @@ interface ActionButton {
 @Entry
 @Component
 struct Webview{
+  public  sheetoptions:SheetOptions={
+    height:SheetSize.FIT_CONTENT,
+    preferType:SheetType.POPUP,
+    blurStyle:BlurStyle.Thin
+  }
   private  actionButtons: ActionButton[] = [
     { icon: $r("app.media.star"), label: "添加书签" },
-    { icon: $r("app.media.list_bullet"), label: "书签收藏" }
+    { icon: $r("app.media.list_bullet"), label: "书签收藏" },
+    { icon: $r("app.media.doc_text_badge_magnifyingglass"),label:"浏览记录"}
   ]
   @State isCoverVisible:boolean=false;
   uiContsxt:UIContext=this.getUIContext();
@@ -97,14 +103,15 @@ struct Webview{
 
         .bindSheet(
           this.isCoverVisible,
-          this.Modalcontent(), {
-          height: '70%',
-          dragBar: true,
-          backgroundColor: Color.White,
-          onWillDismiss: () => {
+          this.Modalcontent(),
+          {
+            height:"50%",
+            blurStyle:BlurStyle.Thin,
+            onWillDismiss: () => {
             this.isCoverVisible = false
           }
         }
+
         )
         .onPageBegin(() => {
 
