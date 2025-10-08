@@ -7,11 +7,11 @@
         "material": {
           "certpath": "C:\\Users\\HELLO WORLD\\.ohos\\config\\default_MyApplication_ZuU13mdDXf50nmTc81O5Ewl1Bm8dwS7ZlKFXPUChL7Y=.cer",
           "keyAlias": "debugKey",
-          "keyPassword": "0000001B53D126A8A12E333BF0A346070750FC5C158509214B52501F428FD609819FF955CF078B9EFB58E5",
+          "keyPassword": "0000001BC616B7D9F408567374D414B57098522DED693BCF893BDFD69F110C9A7DA07472C82FA028EB85CB",
           "profile": "C:\\Users\\HELLO WORLD\\.ohos\\config\\default_MyApplication_ZuU13mdDXf50nmTc81O5Ewl1Bm8dwS7ZlKFXPUChL7Y=.p7b",
           "signAlg": "SHA256withECDSA",
           "storeFile": "C:\\Users\\HELLO WORLD\\.ohos\\config\\default_MyApplication_ZuU13mdDXf50nmTc81O5Ewl1Bm8dwS7ZlKFXPUChL7Y=.p12",
-          "storePassword": "0000001BBF6F97CDED89C3778CEE4778C63BCB1816CA77931D2AD7BBA8E3FDD859F9544068502C8A0D9F29"
+          "storePassword": "0000001B329DDA1156DB076BAA66C4A99B836618A475DC9A12C7F91F1FBB0452F00DCB8F0D4E4AED73BDF2"
         }
       }
     ],
@@ -20,7 +20,7 @@
         "name": "default",
         "signingConfig": "default",
         "targetSdkVersion": "6.0.0(20)",
-        "compatibleSdkVersion": "5.0.5(17)",
+        "compatibleSdkVersion": "6.0.0(20)",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {

@@ -55,8 +55,8 @@ struct NavigationExample{
           Image($r('app.media.magnifyingglass'))
             .width(24)
             .onClick(()=>{
-            this.pageStack.pushPath({name:"Webview",param:this.webtext})
 
+            this.pageStack.pushPath({name:"Webview",param:this.webtext})
             })
         }
         .margin({top:170})

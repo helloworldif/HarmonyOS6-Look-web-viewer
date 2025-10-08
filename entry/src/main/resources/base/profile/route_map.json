@@ -7,6 +7,16 @@
       "data": {
         "description": "this is webview"
       }
+    },
+    {
+    "name": "WebMarkList",
+    "pageSourceFile": "src/main/ets/pages/WebMarkList.ets",
+    "buildFunction": "WebMarklistBuilder"
+    },
+    {
+      "name": "Page",
+      "pageSourceFile": "src/main/ets/pages/Page.ets",
+      "buildFunction": "PageBuilder"
     }
   ]
 }
